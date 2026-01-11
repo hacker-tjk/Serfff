@@ -1,0 +1,7 @@
+pyTelegramBotAPI
+ g4f==0.5.7.3
+ requests 
+ pillow 
+ opencv-python 
+ numpy
+ 
